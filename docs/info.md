@@ -10,6 +10,10 @@ You can also include images in this folder and reference them in the markdown. E
 ## How it works
 
 Explain how your project works
+- ui_in[0]: I0
+- ui_in[1]: I1
+- ui_in[2]: S
+- uo_out[0]: Y
 
 ## How to test
 
