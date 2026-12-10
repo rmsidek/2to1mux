@@ -31,3 +31,7 @@ The design can be verified using a Verilog testbench.
 
 The design is considered functional when the simulated
 outputs match the expected results.
+## External hardware
+Three switches for the input signals and one LED
+with a suitable current-limiting resistor for
+monitoring the output.
