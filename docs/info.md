@@ -6,24 +6,28 @@ sections.
 You can also include images in this folder and reference them in the markdown. Each image must be less than
 512 kb in size, and the combined size of all images must be less than 1 MB.
 -->
+# Project Documentation
 
 ## How it works
 
-Explain how your project works
-The select signal S determines which input is connected
-to the output Y.
-- When S = 0, Y follows I0.
-- When S = 1, Y follows I1.
+This project implements a digital circuit using Verilog RTL.
+
+The circuit processes its input signals according to the
+designed digital logic and generates the corresponding
+output signals.
+
+The design operates according to its specified clock,
+reset and input conditions.
+
 ## How to test
 
-Explain how to use your project
-- ui_in[0]: I0
-- ui_in[1]: I1
-- ui_in[2]: S
-- uo_out[0]: Y
-## External hardware
+The design can be verified using a Verilog testbench.
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
-Three switches for the input signals and one LED
-with a suitable current-limiting resistor for
-monitoring the output.
+1. Apply the reset signal.
+2. Apply the clock signal if required.
+3. Apply different input test patterns.
+4. Monitor the output signals.
+5. Compare the simulated outputs with the expected results.
+
+The design is considered functional when the simulated
+outputs match the expected results.
